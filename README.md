@@ -1,17 +1,17 @@
-# 🤖 Chatbot Intelligent pour Cours
+# Chatbot Intelligent pour Cours
 
-## 👥 Équipe
-- [Votre Nom] - Développeur principal
-- [Nom coéquipier] - Assistant
+##  Équipe
+- assil benmohamed - Développeur principal
 
-## 🎯 Fonctionnalités
-- ✅ Upload de fichiers (PDF, DOCX, TXT)
-- ✅ Questions/Réponses en temps réel
-- ✅ Réponses basées UNIQUEMENT sur le cours uploadé
-- ✅ Interface type ChatGPT
-- ✅ Mémoire de conversation
 
-## 📸 Captures d'écran
+##  Fonctionnalités
+-  Upload de fichiers (PDF, DOCX, TXT)
+- Questions/Réponses en temps réel
+-  Réponses basées UNIQUEMENT sur le cours uploadé
+- Interface type ChatGPT
+- Mémoire de conversation
+
+##  Captures d'écran
 
 ### Interface principale
 ![Interface](screenshots/interface.png)
@@ -25,14 +25,8 @@
 ## 🎥 Démonstration vidéo
 [Lien vers la vidéo démo](https://youtu.be/VIDEO_ID)
 
-## 🚀 Installation
 
-```bash
-# 1. Cloner le projet
-git clone https://github.com/VOTRE_NOM/chatbot_cours.git
-cd chatbot_cours
-
-# 2. Installer les dépendances
+#  Installer les dépendances
 pip install -r requirements.txt
 
 # 3. Configurer la clé API
