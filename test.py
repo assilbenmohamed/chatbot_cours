@@ -7,7 +7,7 @@ load_dotenv()
 api_key = os.getenv("GROQ_API_KEY")
 
 print("🔍 Test de connexion à Groq...")
-print(f"✅ Clé trouvée : {api_key[:15]}...")
+print(f"Clé trouvée : {api_key[:15]}...")
 
 try:
     client = Groq(api_key=api_key)
@@ -18,7 +18,7 @@ try:
         max_tokens=30
     )
     
-    print(f"✅ SUCCÈS ! Réponse : {response.choices[0].message.content}")
+    print(f" SUCCÈS ! Réponse : {response.choices[0].message.content}")
     
 except Exception as e:
-    print(f"❌ Erreur : {e}")
+    print(f" Erreur : {e}")

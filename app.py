@@ -1,4 +1,4 @@
-# app.py - Version Groq (100% gratuit, fonctionne)
+
 import streamlit as st
 from groq import Groq
 import PyPDF2
@@ -9,8 +9,8 @@ from dotenv import load_dotenv
 load_dotenv()
 API_KEY = os.getenv("GROQ_API_KEY")
 
-st.set_page_config(page_title="Chatbot Assistant", page_icon="📚", layout="wide")
-st.title("📚 Chatbot Intelligent - Assistant de Cours")
+st.set_page_config(page_title="Chatbot Assistant",  layout="wide")
+st.title("Chatbot Intelligent - Assistant de Cours")
 
 if "contenu_cours" not in st.session_state:
     st.session_state.contenu_cours = ""
@@ -18,7 +18,7 @@ if "messages" not in st.session_state:
     st.session_state.messages = []
 
 with st.sidebar:
-    st.header("📤 Uploader votre cours")
+    st.header("Uploader votre cours")
     fichier = st.file_uploader("PDF, DOCX, TXT", type=['pdf', 'docx', 'txt'])
     
     def lire_fichier(f):
@@ -38,13 +38,13 @@ with st.sidebar:
         contenu = lire_fichier(fichier)
         if contenu:
             st.session_state.contenu_cours = contenu
-            st.success(f"✅ Chargé ! {len(contenu)} caractères")
+            st.success(f" Chargé ! {len(contenu)} caractères")
     
     if not API_KEY:
-        st.error("❌ Clé API Groq manquante")
+        st.error(" Clé API Groq manquante")
 
 if not st.session_state.contenu_cours:
-    st.info("👆 Uploadez votre cours dans la barre latérale")
+    st.info(" Uploadez votre cours dans la barre latérale")
 else:
     for msg in st.session_state.messages:
         with st.chat_message(msg["role"]):
