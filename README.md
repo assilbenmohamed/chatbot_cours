@@ -3,7 +3,7 @@
 ##  Équipe
 - Assil Benmohamed
 
-## Captures d'écran
+##  Captures d'écran
 
 ### Interface d'accueil
 ![Accueil](screenshots/accueil.png)
@@ -17,8 +17,5 @@
 ## Installation et lancement
 
 ```bash
-# Installer les dépendances
 pip install -r requirements.txt
-
-# Lancer l'application
 streamlit run app.py
